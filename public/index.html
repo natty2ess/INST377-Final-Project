@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Weather Dashboard</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="forecast.html">Forecast</a>
+        <a href="search.html">City Search</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Welcome to the Weather Dashboard</h2>
+
+            <p>
+                Check the current weather, view upcoming forecasts,
+                and search for weather information in different cities.
+            </p>
+        </section>
+
+        <section class="weather-box">
+            <h2 id="city-name">College Park, Maryland</h2>
+
+            <p>Temperature: <span id="temperature">Loading...</span></p>
+
+            <p>Feels Like: <span id="feels-like">Loading...</span></p>
+
+            <p>Humidity: <span id="humidity">Loading...</span></p>
+
+            <p>Wind Speed: <span id="wind-speed">Loading...</span></p>
+
+            <p>Conditions: <span id="conditions">Loading...</span></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>INST 377 - Weather Dashboard</p>
+    </footer>
+
+    <script src="weather.js"></script>
+
+</body>
+</html>
