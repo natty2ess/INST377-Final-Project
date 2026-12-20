@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Weather Forecast</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="forecast.html">Forecast</a>
+        <a href="search.html">City Search</a>
+    </nav>
+
+    <main>
+        <h2 id="city-name">College Park, Maryland</h2>
+
+        <p>Check the upcoming weather for the selected city.</p>
+
+        <section class="weather-box">
+            <h2>Hourly Temperature</h2>
+            <canvas id="weather-chart"></canvas>
+        </section>
+
+        <section class="weather-box">
+            <h2>Hourly Chance of Rain</h2>
+            <canvas id="rain-chart"></canvas>
+        </section>
+
+        <section class="weather-box">
+            <h2>7-Day Forecast</h2>
+            <div id="daily-forecast">
+                Loading forecast...
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>INST 377 - Weather Dashboard</p>
+    </footer>
+
+    <script src="forecast.js"></script>
+
+</body>
+</html>
