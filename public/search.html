@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Search</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>City Search</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="forecast.html">Forecast</a>
+        <a href="search.html">City Search</a>
+    </nav>
+
+    <main>
+        <section class="weather-box">
+            <h2>Search for a City</h2>
+
+            <p>Enter a city name to find weather information.</p>
+
+            <input type="text" id="city-input" placeholder="Enter city name">
+
+            <button onclick="searchCity()">Search</button>
+
+            <div id="search-results"></div>
+        </section>
+
+        <section class="weather-box">
+            <h2>Saved Cities</h2>
+
+            <p>View your saved locations below.</p>
+
+            <div id="saved-cities">Loading cities...</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>INST 377 - Weather Dashboard</p>
+    </footer>
+
+    <script src="search.js"></script>
+
+</body>
+</html>
